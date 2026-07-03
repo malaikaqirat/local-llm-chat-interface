@@ -8,7 +8,7 @@ Simple Streamlit UI that talks to a locally running Ollama LLM.
 1. Pull a model:
    
    ```
-   ollama pull mistral
+   ollama pull phi3
    ```
 1. Start Ollama server (usually auto-starts, or run manually):
    
